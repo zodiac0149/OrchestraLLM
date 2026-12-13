@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "orchestrate-december26-agent"
+version = "0.1.0"
+description = "HackerRank Orchestrate December 2026 Marketing Agency Budget Allocation Agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7,<3.0",
+    "tenacity>=8.3,<10.0",
+    "python-dotenv>=1.0,<2.0",
+    "httpx>=0.27,<1.0",
+    "openai>=1.30,<3.0",
+    "boto3>=1.34,<2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<10.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
